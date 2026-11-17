@@ -5,10 +5,7 @@ __pycache__/
 .ruff_cache/
 .coverage
 htmlcov/
-.env
-.env.*
 !.env.example
-.vscode/
 .idea/
 *.egg-info/
 build/
@@ -16,3 +13,6 @@ dist/
 *.zip
 artifacts/*
 !artifacts/.gitkeep
+data/generated/
+config.bat
+node_modules
