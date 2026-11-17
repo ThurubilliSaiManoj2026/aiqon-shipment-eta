@@ -21,6 +21,8 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import BaseDocTemplate, Frame, PageTemplate, Paragraph, Table, TableStyle, Spacer, PageBreak
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / 'reports/evidence'
 FONT_ROOT = Path(__file__).resolve().parent / 'fonts'
